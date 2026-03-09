@@ -1,0 +1,40 @@
+# Requirements pour l'outil de recherche documentaire vectorisée
+# Date: 2024-12-19
+
+# Core dependencies
+langchain>=0.1.0
+langchain-community>=0.0.20
+langchain-core>=0.1.0
+langchain-openai>=0.0.5
+langchain-ollama>=0.1.0
+langchain-chroma>=0.1.0
+langchain-text-splitters>=0.2.0
+
+# Vector stores
+chromadb>=0.4.0
+faiss-cpu>=1.7.4
+
+# Embeddings
+sentence-transformers>=2.2.0
+transformers>=4.30.0
+
+# Document loaders
+pypdf>=3.17.0
+python-docx>=1.1.0
+unstructured>=0.10.0
+
+# UI
+streamlit>=1.28.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Code quality
+black>=23.9.0
+ruff>=0.1.0
+mypy>=1.6.0
