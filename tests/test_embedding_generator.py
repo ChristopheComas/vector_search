@@ -1,8 +1,3 @@
-"""
-Date: 2024-12-19
-Goal: Unit tests for EmbeddingGenerator module
-"""
-
 import pytest
 
 from vector_search.embedding_generator import EmbeddingGenerator

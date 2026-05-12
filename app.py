@@ -1,8 +1,3 @@
-"""
-Date: 2024-12-19
-Goal: Streamlit application for vectorized document search tool
-"""
-
 import logging
 import streamlit as st
 from pathlib import Path

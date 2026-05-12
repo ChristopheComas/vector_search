@@ -1,8 +1,3 @@
-"""
-Date: 2024-12-19
-Goal: Module for generating embeddings for documents
-"""
-
 import logging
 from typing import List, Optional
 

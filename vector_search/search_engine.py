@@ -1,8 +1,3 @@
-"""
-Date: 2024-12-19
-Goal: Complete search engine combining vector search and LLM
-"""
-
 import logging
 from typing import List, Dict, Any, Optional
 

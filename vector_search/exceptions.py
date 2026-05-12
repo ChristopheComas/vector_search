@@ -1,9 +1,3 @@
-"""
-Date: 2024-12-19
-Goal: Custom exceptions for vectorized document search tool
-"""
-
-
 class VectorSearchError(Exception):
     """Base exception for vector search errors."""
     pass

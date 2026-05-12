@@ -1,8 +1,3 @@
-"""
-Date: 2024-12-19
-Goal: Vectorized document search package
-"""
-
 from vector_search.search_engine import VectorSearchEngine
 from vector_search.document_processor import DocumentProcessor
 from vector_search.embedding_generator import EmbeddingGenerator

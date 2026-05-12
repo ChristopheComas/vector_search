@@ -1,8 +1,3 @@
-"""
-Date: 2024-12-19
-Goal: Example usage of vectorized document search tool
-"""
-
 import logging
 from pathlib import Path
 

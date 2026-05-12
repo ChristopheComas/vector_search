@@ -1,8 +1,3 @@
-"""
-Date: 2024-12-19
-Goal: Centralized configuration for vectorized document search tool
-"""
-
 import os
 from typing import Optional
 from dataclasses import dataclass

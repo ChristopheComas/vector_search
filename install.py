@@ -1,8 +1,3 @@
-"""
-Date: 2024-12-19
-Goal: Installation and dependency verification script
-"""
-
 import subprocess
 import sys
 from pathlib import Path

@@ -157,15 +157,6 @@ ruff check vector_search/ app.py tests/
 mypy vector_search/ app.py
 ```
 
-### Pré-commit hooks
-
-Installez les hooks :
-
-```bash
-cd recherche_vectorise
-pre-commit install
-```
-
 ## 📄 Licence
 
 Ce projet est fourni tel quel pour usage éducatif et de recherche.

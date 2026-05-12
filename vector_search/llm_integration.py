@@ -1,8 +1,3 @@
-"""
-Date: 2024-12-19
-Goal: LLM integration for generating contextualized answers
-"""
-
 import logging
 from typing import List, Optional, Dict, Any
 import socket

@@ -1,5 +1,4 @@
 # Requirements pour l'outil de recherche documentaire vectorisée
-# Date: 2024-12-19
 
 # Core dependencies
 langchain>=0.1.0

@@ -1,8 +1,3 @@
-"""
-Date: 2024-12-19
-Goal: Vector semantic search engine
-"""
-
 import logging
 from pathlib import Path
 from typing import List, Dict, Any, Optional, Tuple

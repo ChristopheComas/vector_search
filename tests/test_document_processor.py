@@ -1,8 +1,3 @@
-"""
-Date: 2024-12-19
-Goal: Unit tests for DocumentProcessor module
-"""
-
 import pytest
 from pathlib import Path
 from tempfile import TemporaryDirectory
