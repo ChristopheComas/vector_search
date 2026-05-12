@@ -146,17 +146,6 @@ Les paramètres peuvent être modifiés dans `vector_search/config.py` :
 - `TOP_K_RESULTS` : Nombre de résultats par défaut
 - `SIMILARITY_THRESHOLD` : Seuil de similarité minimum
 
-## 🔧 Développement
-
-### Formatage du code
-
-```bash
-cd recherche_vectorise
-black vector_search/ app.py tests/
-ruff check vector_search/ app.py tests/
-mypy vector_search/ app.py
-```
-
 ## 📄 Licence
 
 Ce projet est fourni tel quel pour usage éducatif et de recherche.
